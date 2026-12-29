@@ -8,7 +8,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Avance CRM",
+  title: "Avance Salud",
   description: "Expediente clínico",
 };
 

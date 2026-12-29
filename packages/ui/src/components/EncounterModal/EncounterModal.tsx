@@ -101,7 +101,7 @@ export function EncounterModal({
       subtitle={
         isEditing
           ? `Se guardará como versión ${nextVersion ?? 2}. El original se conserva.`
-          : "Consulta estructurada · los campos siguen la historia clínica del CRM"
+          : "Consulta estructurada · los campos siguen la historia clínica de Avance Salud"
       }
       size="lg"
       submitLabel={isEditing ? "Guardar versión" : "Guardar evolución"}

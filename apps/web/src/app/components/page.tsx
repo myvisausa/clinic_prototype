@@ -107,7 +107,7 @@ export default function ComponentsPage() {
     <div className="min-h-full bg-background text-foreground">
       <header className="border-b px-8 py-10" style={{ borderColor: "var(--line)" }}>
         <p className="text-[11px] font-bold uppercase tracking-wide" style={{ color: "var(--muted)" }}>
-          Design system · Avance CRM
+          Design system · Avance Salud
         </p>
         <h1 className="mt-1 text-2xl font-semibold">Componentes</h1>
         <p className="mt-2 max-w-2xl text-[13px]" style={{ color: "var(--muted)" }}>
